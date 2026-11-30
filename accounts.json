@@ -190,7 +190,7 @@
     {
       "name": "TopStep",
       "payouts": 11044,
-      "costs": 3589.15,
+      "costs": 3674.15,
       "feeModal": "topstep",
       "feeRecords": [
         {
@@ -232,6 +232,11 @@
           "date": "2026-10-29",
           "accountNumber": "50KSDTC-LABS006-V2-DLL-45281-98642482",
           "amount": 149.0
+        },
+        {
+          "date": "2026-11-30",
+          "accountNumber": "50KTC-SKU-V2-DLL-45281-94175823",
+          "amount": 85.0
         }
       ]
     },
@@ -722,6 +727,37 @@
       "venueRef": {
         "venue": "NT",
         "ref": "TAKEPROFIT954842007"
+      }
+    },
+    {
+      "id": "ts50ktcvdll2",
+      "name": "TopStep 50k TC V2 (DLL $1K)",
+      "emoji": "",
+      "firm": "TopStep",
+      "accountNumber": "50KTC-SKU-V2-DLL-45281-94175823",
+      "started": "2026-11-30",
+      "method": "hidden",
+      "split": null,
+      "bestDay": 0,
+      "ruleKey": "topstep.50k-tc-v2-dll-1k.challenge",
+      "peak": 50000.0,
+      "balance": 50000.0,
+      "status": "challenge",
+      "records": [],
+      "rules": {
+        "start": 50000.0,
+        "target": 3000,
+        "dd": 2000,
+        "ddType": "EOD",
+        "minDays": 2,
+        "renewable": true,
+        "renewalDate": "2026-12-30",
+        "renewalEveryDays": 30,
+        "consistencyPct": 0.55
+      },
+      "venueRef": {
+        "venue": "TS",
+        "ref": "50KTC-SKU-V2-DLL-45281-94175823"
       }
     }
   ],
