@@ -677,7 +677,7 @@
       "bestDay": 380.75,
       "ruleKey": "tpt.25k.challenge",
       "peak": 25000.0,
-      "balance": 24485.25,
+      "balance": 24149.25,
       "status": "challenge",
       "records": [
         {
@@ -711,6 +711,10 @@
         {
           "date": "2026-11-27",
           "pnl": 58.0
+        },
+        {
+          "date": "2026-11-30",
+          "pnl": -336.0
         }
       ],
       "rules": {
@@ -1272,6 +1276,13 @@
         "net": 5.61,
         "source": "hl_total_equity_close",
         "equity": 628.77,
+        "perpDex": "xyz"
+      },
+      {
+        "date": "2026-11-30",
+        "net": -18.53,
+        "source": "hl_total_equity_close",
+        "equity": 610.24,
         "perpDex": "xyz"
       }
     ]
