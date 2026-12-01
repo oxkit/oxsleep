@@ -409,7 +409,7 @@
       "bestDay": 132.38,
       "ruleKey": "mffu.50k-builder.challenge",
       "peak": 50000.0,
-      "balance": 48188.73,
+      "balance": 48161.21,
       "status": "challenge",
       "records": [
         {
@@ -483,6 +483,10 @@
         {
           "date": "2026-11-27",
           "pnl": -24.38
+        },
+        {
+          "date": "2026-12-01",
+          "pnl": -27.52
         }
       ],
       "rules": {
@@ -509,7 +513,7 @@
       "bestDay": 49.56,
       "ruleKey": "mffu.50k-builder.challenge",
       "peak": 50029.78,
-      "balance": 49742.51,
+      "balance": 49718.05,
       "status": "challenge",
       "records": [
         {
@@ -575,6 +579,10 @@
         {
           "date": "2026-11-27",
           "pnl": -19.24
+        },
+        {
+          "date": "2026-12-01",
+          "pnl": -24.46
         }
       ],
       "rules": {
@@ -603,7 +611,7 @@
       "bestDay": 28.78,
       "ruleKey": "topstep.50k-static-tc.challenge",
       "peak": 50000.0,
-      "balance": 48017.8,
+      "balance": 47995.36,
       "status": "challenge",
       "records": [
         {
@@ -649,6 +657,10 @@
         {
           "date": "2026-11-17",
           "pnl": -44.97
+        },
+        {
+          "date": "2026-12-01",
+          "pnl": -22.44
         }
       ],
       "rules": {
@@ -677,7 +689,7 @@
       "bestDay": 380.75,
       "ruleKey": "tpt.25k.challenge",
       "peak": 25000.0,
-      "balance": 24149.25,
+      "balance": 24025.0,
       "status": "challenge",
       "records": [
         {
@@ -715,6 +727,10 @@
         {
           "date": "2026-11-30",
           "pnl": -336.0
+        },
+        {
+          "date": "2026-12-01",
+          "pnl": -124.25
         }
       ],
       "rules": {
@@ -742,12 +758,17 @@
       "started": "2026-11-30",
       "method": "hidden",
       "split": null,
-      "bestDay": 0,
+      "bestDay": 0.0,
       "ruleKey": "topstep.50k-tc-v2-dll-1k.challenge",
       "peak": 50000.0,
-      "balance": 50000.0,
+      "balance": 49877.91,
       "status": "challenge",
-      "records": [],
+      "records": [
+        {
+          "date": "2026-12-01",
+          "pnl": -122.09
+        }
+      ],
       "rules": {
         "start": 50000.0,
         "target": 3000,
@@ -1283,6 +1304,13 @@
         "net": -18.53,
         "source": "hl_total_equity_close",
         "equity": 610.24,
+        "perpDex": "xyz"
+      },
+      {
+        "date": "2026-12-01",
+        "net": -6.01,
+        "source": "hl_total_equity_close",
+        "equity": 604.23,
         "perpDex": "xyz"
       }
     ]
