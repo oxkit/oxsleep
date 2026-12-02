@@ -409,7 +409,7 @@
       "bestDay": 132.38,
       "ruleKey": "mffu.50k-builder.challenge",
       "peak": 50000.0,
-      "balance": 48161.21,
+      "balance": 48155.57,
       "status": "challenge",
       "records": [
         {
@@ -487,6 +487,10 @@
         {
           "date": "2026-12-01",
           "pnl": -27.52
+        },
+        {
+          "date": "2026-12-02",
+          "pnl": -5.64
         }
       ],
       "rules": {
@@ -513,7 +517,7 @@
       "bestDay": 49.56,
       "ruleKey": "mffu.50k-builder.challenge",
       "peak": 50029.78,
-      "balance": 49718.05,
+      "balance": 49717.83,
       "status": "challenge",
       "records": [
         {
@@ -583,6 +587,10 @@
         {
           "date": "2026-12-01",
           "pnl": -24.46
+        },
+        {
+          "date": "2026-12-02",
+          "pnl": -0.22
         }
       ],
       "rules": {
@@ -689,7 +697,7 @@
       "bestDay": 380.75,
       "ruleKey": "tpt.25k.challenge",
       "peak": 25000.0,
-      "balance": 24025.0,
+      "balance": 23870.75,
       "status": "challenge",
       "records": [
         {
@@ -731,6 +739,10 @@
         {
           "date": "2026-12-01",
           "pnl": -124.25
+        },
+        {
+          "date": "2026-12-02",
+          "pnl": -154.25
         }
       ],
       "rules": {
@@ -761,12 +773,16 @@
       "bestDay": 0.0,
       "ruleKey": "topstep.50k-tc-v2-dll-1k.challenge",
       "peak": 50000.0,
-      "balance": 49877.91,
+      "balance": 49737.48,
       "status": "challenge",
       "records": [
         {
           "date": "2026-12-01",
           "pnl": -122.09
+        },
+        {
+          "date": "2026-12-02",
+          "pnl": -140.43
         }
       ],
       "rules": {
@@ -1311,6 +1327,13 @@
         "net": -6.01,
         "source": "hl_total_equity_close",
         "equity": 604.23,
+        "perpDex": "xyz"
+      },
+      {
+        "date": "2026-12-02",
+        "net": -12.23,
+        "source": "hl_total_equity_close",
+        "equity": 592.0,
         "perpDex": "xyz"
       }
     ]
