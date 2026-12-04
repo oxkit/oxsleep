@@ -409,7 +409,7 @@
       "bestDay": 132.38,
       "ruleKey": "mffu.50k-builder.challenge",
       "peak": 50000.0,
-      "balance": 48167.44,
+      "balance": 48190.56,
       "status": "challenge",
       "records": [
         {
@@ -495,6 +495,10 @@
         {
           "date": "2026-12-03",
           "pnl": 11.87
+        },
+        {
+          "date": "2026-12-04",
+          "pnl": 23.12
         }
       ],
       "rules": {
@@ -521,7 +525,7 @@
       "bestDay": 49.56,
       "ruleKey": "mffu.50k-builder.challenge",
       "peak": 50029.78,
-      "balance": 49729.84,
+      "balance": 49755.6,
       "status": "challenge",
       "records": [
         {
@@ -599,6 +603,10 @@
         {
           "date": "2026-12-03",
           "pnl": 12.01
+        },
+        {
+          "date": "2026-12-04",
+          "pnl": 25.76
         }
       ],
       "rules": {
@@ -705,7 +713,7 @@
       "bestDay": 380.75,
       "ruleKey": "tpt.25k.challenge",
       "peak": 25000.0,
-      "balance": 24121.75,
+      "balance": 24418.0,
       "status": "challenge",
       "records": [
         {
@@ -755,6 +763,10 @@
         {
           "date": "2026-12-03",
           "pnl": 251.0
+        },
+        {
+          "date": "2026-12-04",
+          "pnl": 296.25
         }
       ],
       "rules": {
@@ -782,10 +794,10 @@
       "started": "2026-11-30",
       "method": "hidden",
       "split": null,
-      "bestDay": 241.61,
+      "bestDay": 293.08,
       "ruleKey": "topstep.50k-tc-v2-dll-1k.challenge",
-      "peak": 50000.0,
-      "balance": 49979.09,
+      "peak": 50272.17,
+      "balance": 50272.17,
       "status": "challenge",
       "records": [
         {
@@ -799,6 +811,10 @@
         {
           "date": "2026-12-03",
           "pnl": 241.61
+        },
+        {
+          "date": "2026-12-04",
+          "pnl": 293.08
         }
       ],
       "rules": {
@@ -1357,6 +1373,13 @@
         "net": 7.66,
         "source": "hl_total_equity_close",
         "equity": 599.66,
+        "perpDex": "xyz"
+      },
+      {
+        "date": "2026-12-04",
+        "net": 6.55,
+        "source": "hl_total_equity_close",
+        "equity": 606.21,
         "perpDex": "xyz"
       }
     ]
