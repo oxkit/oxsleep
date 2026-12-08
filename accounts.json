@@ -409,7 +409,7 @@
       "bestDay": 132.38,
       "ruleKey": "mffu.50k-builder.challenge",
       "peak": 50000.0,
-      "balance": 48130.55,
+      "balance": 48142.39,
       "status": "challenge",
       "records": [
         {
@@ -503,6 +503,10 @@
         {
           "date": "2026-12-07",
           "pnl": -60.01
+        },
+        {
+          "date": "2026-12-08",
+          "pnl": 11.84
         }
       ],
       "rules": {
@@ -529,7 +533,7 @@
       "bestDay": 49.56,
       "ruleKey": "mffu.50k-builder.challenge",
       "peak": 50029.78,
-      "balance": 49692.12,
+      "balance": 49721.19,
       "status": "challenge",
       "records": [
         {
@@ -615,6 +619,10 @@
         {
           "date": "2026-12-07",
           "pnl": -63.48
+        },
+        {
+          "date": "2026-12-08",
+          "pnl": 29.07
         }
       ],
       "rules": {
@@ -643,7 +651,7 @@
       "bestDay": 380.75,
       "ruleKey": "tpt.25k.challenge",
       "peak": 25000.0,
-      "balance": 24270.0,
+      "balance": 24239.25,
       "status": "challenge",
       "records": [
         {
@@ -701,6 +709,10 @@
         {
           "date": "2026-12-07",
           "pnl": -148.0
+        },
+        {
+          "date": "2026-12-08",
+          "pnl": -30.75
         }
       ],
       "rules": {
@@ -731,7 +743,7 @@
       "bestDay": 293.08,
       "ruleKey": "topstep.50k-tc-v2-dll-1k.challenge",
       "peak": 50272.17,
-      "balance": 50126.19,
+      "balance": 50105.94,
       "status": "challenge",
       "records": [
         {
@@ -753,6 +765,10 @@
         {
           "date": "2026-12-07",
           "pnl": -145.98
+        },
+        {
+          "date": "2026-12-08",
+          "pnl": -20.25
         }
       ],
       "rules": {
@@ -1325,6 +1341,13 @@
         "net": -0.69,
         "source": "hl_total_equity_close",
         "equity": 605.52,
+        "perpDex": "xyz"
+      },
+      {
+        "date": "2026-12-08",
+        "net": -0.12,
+        "source": "hl_total_equity_close",
+        "equity": 605.4,
         "perpDex": "xyz"
       }
     ]
