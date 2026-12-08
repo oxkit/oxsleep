@@ -718,6 +718,58 @@
         "venue": "NT",
         "ref": "TAKEPROFIT954842007"
       }
+    },
+    {
+      "id": "ts50ktcvdll2",
+      "name": "TopStep 50k TC V2 (DLL $1K)",
+      "emoji": "",
+      "firm": "TopStep",
+      "accountNumber": "50KTC-SKU-V2-DLL-45281-94175823",
+      "started": "2026-11-30",
+      "method": "hidden",
+      "split": null,
+      "bestDay": 293.08,
+      "ruleKey": "topstep.50k-tc-v2-dll-1k.challenge",
+      "peak": 50272.17,
+      "balance": 50126.19,
+      "status": "challenge",
+      "records": [
+        {
+          "date": "2026-12-01",
+          "pnl": -122.09
+        },
+        {
+          "date": "2026-12-02",
+          "pnl": -140.43
+        },
+        {
+          "date": "2026-12-03",
+          "pnl": 241.61
+        },
+        {
+          "date": "2026-12-04",
+          "pnl": 293.08
+        },
+        {
+          "date": "2026-12-07",
+          "pnl": -145.98
+        }
+      ],
+      "rules": {
+        "start": 50000.0,
+        "target": 3000,
+        "dd": 2000,
+        "ddType": "EOD",
+        "minDays": 2,
+        "renewable": true,
+        "renewalDate": "2026-12-30",
+        "renewalEveryDays": 30,
+        "consistencyPct": 0.55
+      },
+      "venueRef": {
+        "venue": "TS",
+        "ref": "50KTC-SKU-V2-DLL-45281-94175823"
+      }
     }
   ],
   "personalLive": {
@@ -3922,71 +3974,6 @@
       }
     },
     {
-      "id": "ts50ktcvdll2",
-      "name": "TopStep 50k TC V2 (DLL $1K)",
-      "emoji": "",
-      "firm": "TopStep",
-      "accountNumber": "50KTC-SKU-V2-DLL-45281-94175823",
-      "started": "2026-11-30",
-      "method": "hidden",
-      "split": null,
-      "bestDay": 293.08,
-      "ruleKey": "topstep.50k-tc-v2-dll-1k.challenge",
-      "peak": 50272.17,
-      "balance": 47995.36,
-      "status": "Failed",
-      "records": [
-        {
-          "date": "2026-12-01",
-          "pnl": -122.09
-        },
-        {
-          "date": "2026-12-02",
-          "pnl": -140.43
-        },
-        {
-          "date": "2026-12-03",
-          "pnl": 241.61
-        },
-        {
-          "date": "2026-12-04",
-          "pnl": 293.08
-        },
-        {
-          "date": "2026-12-07",
-          "pnl": -145.98
-        }
-      ],
-      "rules": {
-        "start": 50000.0,
-        "target": 3000,
-        "dd": 2000,
-        "ddType": "EOD",
-        "minDays": 2,
-        "renewable": true,
-        "renewalDate": "2026-12-30",
-        "renewalEveryDays": 30,
-        "consistencyPct": 0.55
-      },
-      "venueRef": {
-        "venue": "TS",
-        "ref": "50KTC-SKU-V2-DLL-45281-94175823"
-      },
-      "closedDate": "2026-12-07",
-      "finalBalance": 47995.36,
-      "peakBalance": 50272.17,
-      "description": "Account closed as failed.",
-      "inventoryOut": {
-        "actor": "terminal-settings-operator",
-        "selection_kind": "manual",
-        "preview_id": "3bc681174788db7968d43eaff33cef6f8e9e1123b855514afdf9f1f52be2db28",
-        "tracker_sha256": "d6f76fe8df96fa4cccd78ab4f799841547156f8c5c0e498c904b11b57f275484",
-        "at": "2026-12-07T22:13:49.952343-05:00",
-        "closure_authority": "PROJECTX_ACCOUNT_FLAT_CONFIRMED",
-        "operator_attested_no_exposure": true
-      }
-    },
-    {
       "id": "ts50kstatictc1",
       "name": "TopStep 50k Static TC",
       "emoji": "",
@@ -4373,13 +4360,6 @@
         "date": "2026-11-23",
         "firm": "BluSky",
         "account": "BluSky PROPEL 50k",
-        "type": "Challenge",
-        "status": "Failed"
-      },
-      {
-        "date": "2026-12-07",
-        "firm": "TopStep",
-        "account": "TopStep 50k TC V2 (DLL $1K)",
         "type": "Challenge",
         "status": "Failed"
       },
