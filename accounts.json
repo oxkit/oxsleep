@@ -409,7 +409,7 @@
       "bestDay": 132.38,
       "ruleKey": "mffu.50k-builder.challenge",
       "peak": 50000.0,
-      "balance": 48252.37,
+      "balance": 48287.99,
       "status": "challenge",
       "records": [
         {
@@ -515,6 +515,10 @@
         {
           "date": "2026-12-10",
           "pnl": 53.74
+        },
+        {
+          "date": "2026-12-11",
+          "pnl": 35.62
         }
       ],
       "rules": {
@@ -541,7 +545,7 @@
       "bestDay": 52.77,
       "ruleKey": "mffu.50k-builder.challenge",
       "peak": 50029.78,
-      "balance": 49807.22,
+      "balance": 49841.73,
       "status": "challenge",
       "records": [
         {
@@ -639,6 +643,10 @@
         {
           "date": "2026-12-10",
           "pnl": 52.77
+        },
+        {
+          "date": "2026-12-11",
+          "pnl": 34.51
         }
       ],
       "rules": {
@@ -667,7 +675,7 @@
       "bestDay": 380.75,
       "ruleKey": "tpt.25k.challenge",
       "peak": 25000.0,
-      "balance": 24675.75,
+      "balance": 24599.75,
       "status": "challenge",
       "records": [
         {
@@ -737,6 +745,10 @@
         {
           "date": "2026-12-10",
           "pnl": 71.75
+        },
+        {
+          "date": "2026-12-11",
+          "pnl": -76.0
         }
       ],
       "rules": {
@@ -767,7 +779,7 @@
       "bestDay": 293.08,
       "ruleKey": "topstep.50k-tc-v2-dll-1k.challenge",
       "peak": 50646.14,
-      "balance": 50646.14,
+      "balance": 50435.66,
       "status": "challenge",
       "records": [
         {
@@ -801,6 +813,10 @@
         {
           "date": "2026-12-10",
           "pnl": 288.02
+        },
+        {
+          "date": "2026-12-11",
+          "pnl": -210.48
         }
       ],
       "rules": {
@@ -1394,6 +1410,13 @@
         "net": -4.83,
         "source": "hl_total_equity_close",
         "equity": 609.21,
+        "perpDex": "xyz"
+      },
+      {
+        "date": "2026-12-11",
+        "net": -12.39,
+        "source": "hl_total_equity_close",
+        "equity": 596.82,
         "perpDex": "xyz"
       }
     ]
