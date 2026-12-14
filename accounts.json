@@ -1418,6 +1418,13 @@
         "source": "hl_total_equity_close",
         "equity": 596.82,
         "perpDex": "xyz"
+      },
+      {
+        "date": "2026-12-14",
+        "net": 0.0,
+        "source": "hl_total_equity_close",
+        "equity": 596.82,
+        "perpDex": "xyz"
       }
     ]
   },
