@@ -409,7 +409,7 @@
       "bestDay": 132.38,
       "ruleKey": "mffu.50k-builder.challenge",
       "peak": 50000.0,
-      "balance": 48327.98,
+      "balance": 48337.35,
       "status": "challenge",
       "records": [
         {
@@ -523,6 +523,10 @@
         {
           "date": "2026-12-15",
           "pnl": 39.99
+        },
+        {
+          "date": "2026-12-16",
+          "pnl": 9.37
         }
       ],
       "rules": {
@@ -549,7 +553,7 @@
       "bestDay": 52.77,
       "ruleKey": "mffu.50k-builder.challenge",
       "peak": 50029.78,
-      "balance": 49832.27,
+      "balance": 49841.78,
       "status": "challenge",
       "records": [
         {
@@ -655,6 +659,10 @@
         {
           "date": "2026-12-15",
           "pnl": -9.46
+        },
+        {
+          "date": "2026-12-16",
+          "pnl": 9.51
         }
       ],
       "rules": {
@@ -683,7 +691,7 @@
       "bestDay": 293.08,
       "ruleKey": "topstep.50k-tc-v2-dll-1k.challenge",
       "peak": 50646.14,
-      "balance": 50215.86,
+      "balance": 50265.98,
       "status": "challenge",
       "records": [
         {
@@ -725,6 +733,10 @@
         {
           "date": "2026-12-15",
           "pnl": -219.8
+        },
+        {
+          "date": "2026-12-16",
+          "pnl": 50.12
         }
       ],
       "rules": {
@@ -1339,6 +1351,13 @@
         "net": -27.85,
         "source": "hl_total_equity_close",
         "equity": 568.97,
+        "perpDex": "xyz"
+      },
+      {
+        "date": "2026-12-16",
+        "net": -10.97,
+        "source": "hl_total_equity_close",
+        "equity": 558.0,
         "perpDex": "xyz"
       }
     ]
