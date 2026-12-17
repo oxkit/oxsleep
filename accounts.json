@@ -307,7 +307,7 @@
     {
       "name": "TPT",
       "payouts": 0,
-      "costs": 1436.0,
+      "costs": 1511.0,
       "feeModal": "tpt",
       "feeRecords": [
         {
@@ -363,6 +363,11 @@
         {
           "date": "2026-11-18",
           "accountNumber": "TAKEPROFIT954842007",
+          "amount": 75.0
+        },
+        {
+          "date": "2026-12-17",
+          "accountNumber": "TAKEPROFIT561113477",
           "amount": 75.0
         }
       ]
@@ -757,6 +762,37 @@
       "venueRef": {
         "venue": "TS",
         "ref": "50KTC-SKU-V2-DLL-45281-94175823"
+      }
+    },
+    {
+      "id": "tpt25ktakeprofittrad4",
+      "name": "Take Profit Trader (TPT) 25K",
+      "emoji": "",
+      "firm": "TPT",
+      "accountNumber": "TAKEPROFIT561113477",
+      "started": "2026-12-17",
+      "method": "hidden",
+      "split": null,
+      "bestDay": 0,
+      "ruleKey": "tpt.25k.challenge",
+      "peak": 25000.0,
+      "balance": 25000.0,
+      "status": "challenge",
+      "records": [],
+      "rules": {
+        "start": 25000.0,
+        "target": 1500,
+        "dd": 1500,
+        "ddType": "EOD",
+        "minDays": 5,
+        "renewable": true,
+        "renewalDate": "2027-01-16",
+        "renewalEveryDays": 30,
+        "consistencyPct": 0.5
+      },
+      "venueRef": {
+        "venue": "NT",
+        "ref": "TAKEPROFIT561113477"
       }
     }
   ],
