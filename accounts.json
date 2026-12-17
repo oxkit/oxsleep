@@ -691,7 +691,7 @@
       "bestDay": 293.08,
       "ruleKey": "topstep.50k-tc-v2-dll-1k.challenge",
       "peak": 50646.14,
-      "balance": 50265.98,
+      "balance": 50240.88,
       "status": "challenge",
       "records": [
         {
@@ -737,6 +737,10 @@
         {
           "date": "2026-12-16",
           "pnl": 50.12
+        },
+        {
+          "date": "2026-12-17",
+          "pnl": -25.1
         }
       ],
       "rules": {
@@ -1358,6 +1362,13 @@
         "net": -10.97,
         "source": "hl_total_equity_close",
         "equity": 558.0,
+        "perpDex": "xyz"
+      },
+      {
+        "date": "2026-12-17",
+        "net": -18.87,
+        "source": "hl_total_equity_close",
+        "equity": 539.13,
         "perpDex": "xyz"
       }
     ]
