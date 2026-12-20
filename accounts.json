@@ -543,7 +543,8 @@
         "target": 3000,
         "dd": 2000,
         "ddType": "EOD",
-        "renewable": false
+        "renewable": false,
+        "trailLockOffset": 100
       },
       "venueRef": {
         "venue": "NT",
@@ -679,7 +680,8 @@
         "target": 3000,
         "dd": 2000,
         "ddType": "EOD",
-        "renewable": false
+        "renewable": false,
+        "trailLockOffset": 100
       },
       "venueRef": {
         "venue": "QT",
@@ -765,7 +767,8 @@
         "renewable": true,
         "renewalDate": "2026-12-30",
         "renewalEveryDays": 30,
-        "consistencyPct": 0.55
+        "consistencyPct": 0.55,
+        "trailLockOffset": 0
       },
       "venueRef": {
         "venue": "TS",
@@ -796,7 +799,8 @@
         "renewable": true,
         "renewalDate": "2027-01-16",
         "renewalEveryDays": 30,
-        "consistencyPct": 0.5
+        "consistencyPct": 0.5,
+        "trailLockOffset": 0
       },
       "venueRef": {
         "venue": "NT",

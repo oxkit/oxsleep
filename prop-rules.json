@@ -109,7 +109,8 @@
       "minDays": 2,
       "payoutRules": {
         "confirmWithUser": true
-      }
+      },
+      "trailLockOffset": 0
     },
     "topstep.25k-static-tc.challenge": {
       "template": "challenge",
