@@ -414,7 +414,7 @@
       "bestDay": 132.38,
       "ruleKey": "mffu.50k-builder.challenge",
       "peak": 50000.0,
-      "balance": 48421.07,
+      "balance": 48419.81,
       "status": "challenge",
       "records": [
         {
@@ -540,6 +540,10 @@
         {
           "date": "2026-12-21",
           "pnl": 56.85
+        },
+        {
+          "date": "2026-12-22",
+          "pnl": -1.26
         }
       ],
       "rules": {
@@ -567,7 +571,7 @@
       "bestDay": 52.77,
       "ruleKey": "mffu.50k-builder.challenge",
       "peak": 50029.78,
-      "balance": 49818.3,
+      "balance": 49833.57,
       "status": "challenge",
       "records": [
         {
@@ -681,6 +685,10 @@
         {
           "date": "2026-12-21",
           "pnl": -23.48
+        },
+        {
+          "date": "2026-12-22",
+          "pnl": 15.27
         }
       ],
       "rules": {
@@ -710,7 +718,7 @@
       "bestDay": 293.08,
       "ruleKey": "topstep.50k-tc-v2-dll-1k.challenge",
       "peak": 50646.14,
-      "balance": 50273.42,
+      "balance": 50316.5,
       "status": "challenge",
       "records": [
         {
@@ -768,6 +776,10 @@
         {
           "date": "2026-12-21",
           "pnl": -79.92
+        },
+        {
+          "date": "2026-12-22",
+          "pnl": 43.08
         }
       ],
       "rules": {
@@ -796,15 +808,19 @@
       "started": "2026-12-17",
       "method": "hidden",
       "split": null,
-      "bestDay": 0.0,
+      "bestDay": 41.0,
       "ruleKey": "tpt.25k.challenge",
       "peak": 25000.0,
-      "balance": 24917.5,
+      "balance": 24958.5,
       "status": "challenge",
       "records": [
         {
           "date": "2026-12-21",
           "pnl": -82.5
+        },
+        {
+          "date": "2026-12-22",
+          "pnl": 41.0
         }
       ],
       "rules": {
@@ -1448,6 +1464,13 @@
         "net": -6.38,
         "source": "hl_total_equity_close",
         "equity": 535.07,
+        "perpDex": "xyz"
+      },
+      {
+        "date": "2026-12-22",
+        "net": 13.35,
+        "source": "hl_total_equity_close",
+        "equity": 548.42,
         "perpDex": "xyz"
       }
     ]
