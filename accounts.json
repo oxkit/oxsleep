@@ -718,7 +718,7 @@
       "bestDay": 293.08,
       "ruleKey": "topstep.50k-tc-v2-dll-1k.challenge",
       "peak": 50646.14,
-      "balance": 50316.5,
+      "balance": 50362.84,
       "status": "challenge",
       "records": [
         {
@@ -780,6 +780,10 @@
         {
           "date": "2026-12-22",
           "pnl": 43.08
+        },
+        {
+          "date": "2026-12-23",
+          "pnl": 46.34
         }
       ],
       "rules": {
@@ -808,10 +812,10 @@
       "started": "2026-12-17",
       "method": "hidden",
       "split": null,
-      "bestDay": 41.0,
+      "bestDay": 45.0,
       "ruleKey": "tpt.25k.challenge",
-      "peak": 25000.0,
-      "balance": 24958.5,
+      "peak": 25007.0,
+      "balance": 25003.5,
       "status": "challenge",
       "records": [
         {
@@ -821,6 +825,10 @@
         {
           "date": "2026-12-22",
           "pnl": 41.0
+        },
+        {
+          "date": "2026-12-23",
+          "pnl": 45.0
         }
       ],
       "rules": {
@@ -1471,6 +1479,13 @@
         "net": 13.35,
         "source": "hl_total_equity_close",
         "equity": 548.42,
+        "perpDex": "xyz"
+      },
+      {
+        "date": "2026-12-23",
+        "net": 3.3,
+        "source": "hl_total_equity_close",
+        "equity": 551.72,
         "perpDex": "xyz"
       }
     ]
