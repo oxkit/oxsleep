@@ -414,7 +414,7 @@
       "bestDay": 132.38,
       "ruleKey": "mffu.50k-builder.challenge",
       "peak": 50000.0,
-      "balance": 48444.8,
+      "balance": 48505.41,
       "status": "challenge",
       "records": [
         {
@@ -548,6 +548,10 @@
         {
           "date": "2026-12-24",
           "pnl": 24.99
+        },
+        {
+          "date": "2026-12-28",
+          "pnl": 60.61
         }
       ],
       "rules": {
@@ -572,10 +576,10 @@
       "started": "2026-10-29",
       "method": "hidden",
       "split": null,
-      "bestDay": 52.77,
+      "bestDay": 63.53,
       "ruleKey": "mffu.50k-builder.challenge",
       "peak": 50029.78,
-      "balance": 49845.58,
+      "balance": 49909.11,
       "status": "challenge",
       "records": [
         {
@@ -697,6 +701,10 @@
         {
           "date": "2026-12-24",
           "pnl": 12.01
+        },
+        {
+          "date": "2026-12-28",
+          "pnl": 63.53
         }
       ],
       "rules": {
@@ -723,10 +731,10 @@
       "started": "2026-11-30",
       "method": "hidden",
       "split": null,
-      "bestDay": 293.08,
+      "bestDay": 373.42,
       "ruleKey": "topstep.50k-tc-v2-dll-1k.challenge",
-      "peak": 50646.14,
-      "balance": 50466.74,
+      "peak": 50840.16,
+      "balance": 50840.16,
       "status": "challenge",
       "records": [
         {
@@ -796,6 +804,10 @@
         {
           "date": "2026-12-24",
           "pnl": 103.9
+        },
+        {
+          "date": "2026-12-28",
+          "pnl": 373.42
         }
       ],
       "rules": {
@@ -824,10 +836,10 @@
       "started": "2026-12-17",
       "method": "hidden",
       "split": null,
-      "bestDay": 101.5,
+      "bestDay": 364.0,
       "ruleKey": "tpt.25k.challenge",
-      "peak": 25206.5,
-      "balance": 25105.0,
+      "peak": 25833.0,
+      "balance": 25469.0,
       "status": "challenge",
       "records": [
         {
@@ -845,6 +857,10 @@
         {
           "date": "2026-12-24",
           "pnl": 101.5
+        },
+        {
+          "date": "2026-12-28",
+          "pnl": 364.0
         }
       ],
       "rules": {
@@ -1509,6 +1525,13 @@
         "net": 3.03,
         "source": "hl_total_equity_close",
         "equity": 554.75,
+        "perpDex": "xyz"
+      },
+      {
+        "date": "2026-12-28",
+        "net": 5.45,
+        "source": "hl_total_equity_close",
+        "equity": 560.2,
         "perpDex": "xyz"
       }
     ]
